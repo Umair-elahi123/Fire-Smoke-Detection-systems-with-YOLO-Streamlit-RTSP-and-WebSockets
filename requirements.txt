@@ -1,0 +1,8 @@
+roboflow
+ultralytics
+streamlit
+torch
+opencv-python
+pillow
+numpy
+pandas
